@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>花のこみち｜取り置き比較デモ（保存なし）</title>
+<title>花のこみち 管理システム｜売上入力デモ（保存なし）</title>
 <style>
 :root{font-family:"Yu Gothic UI","Meiryo",sans-serif;color:#293c33;background:#eff2ed;--green:#315e49;--line:#cbd5cb;--soft:#eef4ee}*{box-sizing:border-box}body{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:default}a,label{ -webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,label:focus-visible,input:focus-visible{outline:3px solid #ba7e30;outline-offset:2px}.state{position:fixed;left:-200px}.workspace{max-width:1120px;margin:0 auto;padding:38px 28px;display:grid;grid-template-columns:270px 1fr;gap:70px}.guide{padding-top:15px}.eyebrow{font-size:11px;letter-spacing:.12em;color:#748174}.guide h1{font-size:25px;line-height:1.65;font-weight:650;margin:14px 0}.guide p{font-size:13px;line-height:1.9;color:#607064}.rule{height:1px;background:#d0d8ce;margin:23px 0}.preview-menu{display:grid;gap:8px}.preview-menu label{border:1px solid var(--line);background:#fafcf9;border-radius:6px;padding:12px 14px;cursor:pointer;font-size:13px;display:flex;justify-content:space-between}.preview-menu small{font-size:10px;opacity:.75}.guide .small{font-size:11px;line-height:1.9}.guide ul{padding-left:18px;font-size:12px;line-height:1.9;color:#607064}.tag{display:inline-block;padding:2px 6px;border:1px solid #c9cdbb;border-radius:3px;font-size:10px;color:#6a7154;background:#f8f8ef}.stage{display:flex;flex-direction:column;align-items:center}.stage-caption,.caption{width:430px;max-width:100%;font-size:11px;color:#748174;line-height:1.8}.stage-caption{display:flex;justify-content:space-between;margin-bottom:10px}.phone{width:430px;max-width:100%;height:850px;position:relative;background:#fff;border:1px solid #bac8bd;border-radius:9px;box-shadow:0 14px 40px #315e4912;display:flex;flex-direction:column;overflow:hidden}.app-header{border-top:4px solid var(--green);border-bottom:1px solid var(--line);padding:14px 12px 12px}.title-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.title-row h2{font-size:15px;letter-spacing:-.04em;margin:0;white-space:nowrap}.date{font-size:11px;padding:9px 7px;white-space:nowrap;background:#fff;border:1px solid #b9c9be;border-radius:4px}.account{padding:12px 10px;background:var(--soft);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;flex-wrap:wrap}.serial{display:flex;align-items:center;gap:5px;margin-right:auto;white-space:nowrap}.serial strong{font-size:16px}.add-account{font-size:10px;padding:6px 4px;background:white;border:1px solid #aabcae;border-radius:3px}.sum{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap;margin-left:auto}.status{color:#737c76;background:#fff;border:1px solid #aeb8af;border-radius:2px;padding:6px 5px;font-size:10px;white-space:nowrap}.paid-status{display:none;color:#ba3e3e;border-color:#ba7878}.total-qty{font-size:11px;white-space:nowrap}.total-qty b{font-size:15px}.total-label{font-size:11px;white-space:nowrap}.amount{font-size:23px;font-weight:650;letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}.amount small{font-size:11px;margin-left:2px}.payment{display:flex;justify-content:space-between;align-items:center;padding:12px;gap:8px;border-bottom:1px solid var(--line)}.payment-method{display:flex;align-items:center;gap:6px}.payment-method>span{font-size:11px;color:#6d7b70}.btn{display:inline-flex;align-items:center;justify-content:center;height:39px;padding:0 12px;border:1px solid #bccbbf;border-radius:5px;background:#fff;font-size:12px;white-space:nowrap}.cash{background:var(--green);color:#fff;border-color:var(--green)}.details-heading{display:flex;justify-content:space-between;padding:12px 12px 8px;font-size:10px;color:#7a877c}.details-heading strong{font-size:12px;color:#41594a}.sheet-scroll{flex:1;min-height:0;margin:0 10px;border:1px solid var(--line);overflow:auto}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;font-variant-numeric:tabular-nums}col:nth-child(1){width:27%}col:nth-child(2){width:22%}col:nth-child(3){width:11%}col:nth-child(4){width:18%}col:nth-child(5){width:22%}th{background:#e7eee7;color:#4b6051;height:32px;font-weight:600;font-size:11px;position:sticky;top:0}td{height:48px;padding:4px 6px;border-top:1px solid #d7dfd6;white-space:nowrap;overflow:hidden;text-overflow:clip}td,th{border-right:1px solid #d3ddd2}td:last-child,th:last-child{border-right:0}td:nth-child(n+3){text-align:right}td:last-child{background:#f4f7f2;font-weight:600}td label{cursor:pointer;display:block;overflow:hidden;text-overflow:clip;line-height:38px}td .row-no{font-size:9px;color:#8a968e;margin-right:5px}.excluded td{background:#eee;color:#929a94;text-decoration:line-through}.excluded .row-no{text-decoration:none}.blank td{color:#a5afa7}.blank td:empty:after{content:"　"}.table-note{padding:8px 12px 2px;font-size:10px;line-height:1.7;color:#7e8a80}.actions{padding:10px 12px 12px}.add-line{width:100%;margin-bottom:10px;background:var(--soft);height:42px}.navigation{display:flex;gap:8px}.navigation .next{background:var(--green);border-color:var(--green);color:#fff}.navigation .prev{margin-left:auto}.footer-note{padding:9px 12px;border-top:1px solid #dbe2d8;background:#f7f9f5;font-size:10px;color:#7b897e;display:flex;justify-content:space-between}.caption{margin:12px 0}.scrim{display:none;position:absolute;inset:0;background:#17332240;cursor:pointer}.bottom-sheet{display:none;position:absolute;bottom:0;left:0;right:0;background:#fff;max-height:78%;border-radius:13px 13px 0 0;box-shadow:0 -8px 28px #263b321c;border-top:1px solid #b7c7bb;overflow:hidden;flex-direction:column}.handle{height:3px;width:32px;background:#cbd5cc;border-radius:4px;margin:9px auto 8px;flex-shrink:0}.panel-header{position:relative;padding:0 52px 10px 14px;border-bottom:1px solid #dae2d7;flex-shrink:0}.panel-header h3{font-size:16px;margin:0 0 5px}.context{font-size:11px;line-height:1.7;color:#67796c}.context strong{color:#324b3a}.close{position:absolute;right:12px;top:0;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:25px;border:1px solid #c5d0c4;border-radius:4px;cursor:pointer;background:white}.panel-content{padding:0 14px 14px;overflow:auto;min-height:0;overscroll-behavior:contain;touch-action:pan-y}.section-label{font-size:11px;color:#6c7f70;margin:11px 0 6px;display:flex;align-items:center;justify-content:space-between}.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.choice{height:39px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #bdcdbf;border-radius:4px;font-size:15px;font-variant-numeric:tabular-nums;overflow:hidden;white-space:nowrap;text-overflow:clip}.choice.word{display:block;text-align:center;line-height:37px;padding:0 5px;font-size:11px}.categories{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:12px 0 8px}.category{height:35px;border:1px solid #c6d1c4;border-radius:4px;background:#f8faf6;display:flex;align-items:center;justify-content:center;font-size:11px;white-space:nowrap}.category.active{background:var(--green);color:white;border-color:var(--green)}.product-panel{height:656px;max-height:80%}.product-panel .panel-content{display:flex;flex-direction:column;padding-bottom:0;overflow:hidden}.recent,.categories,.section-label,.jumps{flex-shrink:0}.jumps{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin:2px 0 7px}.jumps a{height:31px;display:flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid #c6d3c6;border-radius:3px;font-size:12px;background:#f6f9f4}.product-list{overflow-y:auto;min-height:100px;flex:1;border:1px solid var(--line);overscroll-behavior:contain;touch-action:pan-y;scroll-behavior:auto}.kana-group{scroll-margin-top:0}.kana-group h4{margin:0;background:#eef3ec;padding:6px 10px;font-size:10px;color:#6b7e6f}.product-item{display:flex;flex-direction:column;padding:7px 10px;min-height:47px;border-top:1px solid #e0e7dc}.product-item span{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:clip}.product-item small{font-size:9px;color:#839084;margin-top:2px}.panel-footer{padding:10px 14px 14px;display:flex;gap:8px;flex-shrink:0;background:#fff;border-top:1px solid #d5dfd1}.panel-footer .direct{margin:0;flex:1}.direct{display:flex;align-items:center;justify-content:center;border:1px solid #bacbbe;border-radius:4px;background:#f7faf5;height:40px;width:100%;font-size:12px;margin-top:12px}.panel-note{font-size:10px;color:#7e8b7e;line-height:1.8;margin:10px 0 0}.pay-amount,.pay-qty,.pay-body{display:none}
 #product:checked~.workspace .scrim,#quantity:checked~.workspace .scrim,#price:checked~.workspace .scrim{display:block}
@@ -551,6 +551,16 @@ body.panel-text-pointer #memo-form input:focus,body.panel-text-pointer #hold-for
 .extra-restore-row>span{display:table-cell}
 .extra-restore-row>span:nth-child(2){padding-inline:12px;text-align:center}
 @media(max-width:374px){#extra-account-panel .extra-account-row{font-size:14px}}
+/* 2026-12-07 UI demo. Production persistence and integrations are intentionally absent. */
+[hidden]{display:none!important}
+body[data-screen=top] .phone> :not(#top-screen),body[data-screen=data] .phone> :not(#data-screen){display:none!important}
+.menu-screen{display:flex;flex-direction:column;min-height:0;height:100%;overflow:auto;padding:20px 16px;background:#fbfcfa;color:#293c33}
+.home-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.home-heading h1{font-size:24px;line-height:1.45;margin:0}.home-heading h1 span{font-size:20px}.settings{width:44px;height:44px;border:1px solid #cad4cb;border-radius:8px;background:white;padding:10px}.settings svg{width:24px;height:24px}
+.demo-notice{font-size:12px;color:#637266;line-height:1.7;margin:12px 0 18px}.home-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.home-grid button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:119px;border:1px solid #c4d1c5;border-radius:10px;background:#fff;padding:14px 4px;color:#315e49}.home-grid svg{width:30px;height:30px}.home-grid strong{font-size:16px}.home-grid small{font-size:12px}.home-grid button:disabled{color:#7c857f;background:#f0f2ef}.home-grid button:not(:disabled){box-shadow:0 2px 6px #315e4910;cursor:pointer}.history-section{display:flex;flex-direction:column;min-height:0;flex:1;margin-top:24px}.history-section h2{font-size:18px;margin:0}.history-section>p{font-size:12px;margin:8px 0;color:#637266}.history-list{overflow-y:auto;overscroll-behavior:contain;min-height:125px;max-height:340px;flex:1;border:1px solid #cbd5cb;border-radius:8px;background:#fff}.sample-label{display:block;padding:12px;background:#fff5d6;font-size:11px;line-height:1.6}.history-list article{padding:12px;border-top:1px solid #e3e8e0}.history-list article small,.history-list article strong{display:block}.history-list article small{font-size:11px;color:#707b72;margin-bottom:5px}.history-list article strong{font-size:14px}.history-list article p{font-size:12px;margin:5px 0 0}.top-back{min-height:44px;border:1px solid #c5d0c4;border-radius:5px;background:#fff;padding:8px 12px;align-self:flex-start;font-size:14px}.app-header>.top-back{margin-bottom:9px}.data-buttons{display:flex;flex-direction:column;gap:18px}.data-buttons button{min-height:68px;background:white;border:1px solid #cbd5cb;border-radius:8px;font-size:18px;color:#758078}.data-buttons small{display:block;font-size:12px;margin-top:6px}.menu-screen>h1{font-size:22px;margin:24px 0 0}
+.event-control{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;min-height:42px;flex-shrink:0}.event-control input{width:22px;height:22px;accent-color:#315e49}.item-badge{display:inline-flex!important;align-items:center;justify-content:center;flex:none;min-width:18px;height:20px;margin-right:3px;border-radius:3px;font-size:12px!important;font-weight:700;color:white!important;vertical-align:middle}.class-badge{background:#315e49}.event-badge{background:#e8b818}.product-item{flex-direction:row;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid #e0e7dc;background:white;min-height:44px}.product-item>span:not(.item-badge){font-size:14px;white-space:normal;overflow-wrap:anywhere}.recent .choice.word{display:flex;align-items:center;width:max-content;max-width:none}.sheet-scroll .cell-text label,.sheet-scroll .cell-text{display:flex;align-items:center;min-width:0}.name-test-string{min-width:0;overflow:hidden}.name2-entry{display:flex;flex-direction:column;gap:8px}.name2-entry input{width:100%;min-height:44px;font-size:16px;padding:8px}.name2-entry label{margin-top:6px}#name2-register{align-self:flex-end;min-width:90px;min-height:44px}.number-form:not([hidden]){display:flex;gap:8px;margin:12px 0}.number-form input{width:0;flex:1;min-height:44px;font-size:18px;padding:6px}.number-form button{min-width:70px}.product-panel .panel-footer [hidden]{display:none!important}
+.product-item .item-badge,.recent .item-badge{min-width:18px;width:18px;line-height:20px;margin-top:0;white-space:nowrap;overflow:visible}
+@media(max-width:359px){.menu-screen{padding:16px 12px}.home-grid{gap:9px}.home-grid strong{font-size:14px}.home-grid button{min-height:106px}.history-section{margin-top:18px}}
+
 </style></head><body class="iphone-demo focus-view">
 <input class="state" type="radio" name="preview" id="main" checked aria-label="会計入力の見本"><input class="state" type="radio" name="preview" id="product" aria-label="品名パネルの見本"><input class="state" type="radio" name="preview" id="quantity" aria-label="数量パネルの見本"><input class="state" type="radio" name="preview" id="price" aria-label="単価パネルの見本"><input class="state" type="radio" name="preview" id="paypay" aria-label="別会計の見本">
 <input class="state" type="radio" name="account-preview" id="a-first"  aria-label="先頭会計の固定見本"><input class="state" type="radio" name="account-preview" id="a-middle" checked aria-label="途中会計の固定見本"><input class="state" type="radio" name="account-preview" id="a-last"  aria-label="最後の既存会計の固定見本"><input class="state" type="radio" name="account-preview" id="a-new"  aria-label="新しい来客の空白会計の固定見本"><input class="state" type="radio" name="account-preview" id="a-over"  aria-label="桁超過の固定見本"><input class="state" type="radio" name="account-preview" id="a-qty-only"><input class="state" type="radio" name="account-preview" id="a-money-only"><input class="state" type="radio" name="account-preview" id="a-boundary"><input class="state" type="checkbox" id="paid-preview" aria-label="現金の決済状態の表示切替"><main class="workspace"><aside class="guide"><div class="preview-tools"><button type="button" id="focus-view">デモへ戻る</button></div><div class="eyebrow">第6版から分けた比較試作</div><h1>実寸と押しやすさを試します</h1><p>花のこみち売上入力システム<br>数量・単価の3タップ連続入力を試します。</p><div class="rule"></div>
@@ -573,8 +583,8 @@ body.panel-text-pointer #memo-form input:focus,body.panel-text-pointer #hold-for
 <tbody class="overflow-body"><tr><td title="ガーデンシクラメン・冬の限定品種"><span class="row-no">1</span>ガーデンシクラメン・冬の限定品種</td><td title="フリル咲きピンク・仕入番号12345">フリル咲きピンク・仕入番号12345</td><td><span class="number over-number">1,250</span></td><td><span class="number over-number">123</span></td><td><span class="number over-total">153,750</span></td></tr></tbody><tbody class="pay-body"><tr><td title="ガーデンシクラメン"><span class="row-no">1</span>ガーデンシクラメン</td><td>白</td><td>300</td><td>2</td><td>600</td></tr></tbody><tbody><tr class="blank"><td><label for="product">品名を選択</label></td><td></td><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
 <div class="table-note">グレーの行は除外中です。<br>行を左スワイプして［除外］／［戻す］を押します。</div><div class="actions"><button class="btn add-line" type="button">＋ 行追加</button><nav class="navigation" aria-label="会計移動"><button class="add-account" type="button" title="名称・操作は仮案です"><span class="button-caption">複数会計</span></button><button class="btn list-button" type="button" title="会計一覧を開きます">会計一覧</button><div class="nav-pair nav-first"><button class="btn" disabled aria-label="〈前"><span class="button-caption caption-prev"><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M5 1L1 6L5 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="caption-text">前</span></span></button><label class="btn next" for="a-middle" aria-label="次〉"><span class="button-caption caption-next"><span class="caption-text">次</span><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M1 1L5 6L1 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></label></div><div class="nav-pair nav-middle"><label class="btn" for="a-first" aria-label="〈前"><span class="button-caption caption-prev"><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M5 1L1 6L5 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="caption-text">前</span></span></label><label class="btn next" for="a-last" aria-label="次〉"><span class="button-caption caption-next"><span class="caption-text">次</span><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M1 1L5 6L1 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></label></div><div class="nav-pair nav-last"><label class="btn" for="a-middle" aria-label="〈前"><span class="button-caption caption-prev"><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M5 1L1 6L5 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="caption-text">前</span></span></label><label class="btn next" for="a-new" aria-label="新規〉"><span class="button-caption caption-next"><span class="caption-text">新規</span><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M1 1L5 6L1 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></label></div><div class="nav-pair nav-new"><label class="btn" for="a-last" aria-label="〈前"><span class="button-caption caption-prev"><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M5 1L1 6L5 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="caption-text">前</span></span></label><button class="btn" disabled title="空白会計からの次操作は詳細未確定です" aria-label="次〉"><span class="button-caption caption-next"><span class="caption-text">次</span><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M1 1L5 6L1 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></div><div class="nav-pair nav-over"><label class="btn" for="a-middle" aria-label="〈前"><span class="button-caption caption-prev"><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M5 1L1 6L5 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="caption-text">前</span></span></label><label class="btn next" for="a-last" aria-label="次〉"><span class="button-caption caption-next"><span class="caption-text">次</span><svg class="caption-arrow" viewBox="0 0 6 12" aria-hidden="true" focusable="false"><path d="M1 1L5 6L1 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></label></div></nav></div><div class="footer-note"><span>数量・単価の比較試作</span><span>数量×単価を計算／保存なし</span></div>
 <label class="scrim" for="main" aria-label="取消してパネルを閉じます"></label>
-<section class="bottom-sheet product-panel" aria-label="品名選択の表示見本"><div class="handle"></div><header class="panel-header"><h3>品名を選択</h3><div class="context"><strong>明細行No.1 ｜ ビオラ</strong><br>現在の品名：ビオラ ／ 名称2：フリル紫</div><label class="close" for="main" aria-label="取消して閉じます">×</label></header><div class="panel-content"><div class="recent-switch"><span class="recent-toggle" aria-label="最近使用：花">花</span><div class="recent recent-flowers"><div class="choice word" title="ビオラ">ビオラ</div><div class="choice word" title="パンジー">パンジー</div><div class="choice word" title="アリッサム">アリッサム</div><div class="choice word" title="ガーデンシクラメン">ガーデンシクラメン</div><div class="choice word" title="キク">キク</div><div class="choice word" title="カルーナ">カルーナ</div><div class="choice word" title="ハボタン">ハボタン</div><div class="choice word" title="プリムラ">プリムラ</div></div><div class="recent recent-materials"><div class="choice word" title="培養土">培養土</div><div class="choice word" title="鉢">鉢</div><div class="choice word" title="肥料">肥料</div><div class="choice word" title="支柱">支柱</div><div class="choice word" title="鉢底石">鉢底石</div><div class="choice word" title="プランター">プランター</div></div><div class="recent recent-events"><span class="recent-empty">最近使用したイベントはありません</span></div></div><div class="categories"><div class="seasons"><span class="category">春</span><span class="category">夏</span><span class="category active">秋</span><span class="category">冬</span></div><span class="category">資材</span><span class="category">イベント</span></div><div class="catalog"><div class="product-list" aria-label="縦1列の品名一覧"><section id="kana-a" class="kana-group"><div class="product-item" data-kana="ありっさむ"><span>アリッサム</span></div><div class="product-item" data-kana="うぃんたーこすもす"><span>ウィンターコスモス</span></div></section><section id="kana-ka" class="kana-group"><div class="product-item" data-kana="がーでんしくらめん"><span>ガーデンシクラメン</span></div><div class="product-item" data-kana="かるーな"><span>カルーナ</span></div><div class="product-item" data-kana="きく"><span>キク</span></div></section><section id="kana-sa" class="kana-group"><div class="product-item" data-kana="しくらめん"><span>シクラメン</span></div><div class="product-item" data-kana="すいーとありっさむ"><span>スイートアリッサム</span></div></section><section id="kana-ta" class="kana-group"><div class="product-item" data-kana="だいあんさす"><span>ダイアンサス</span></div></section><section id="kana-na" class="kana-group"><div class="product-item" data-kana="なでしこ"><span>ナデシコ</span></div></section><section id="kana-ha" class="kana-group"><div class="product-item" data-kana="はぼたん"><span>ハボタン</span></div><div class="product-item" data-kana="ぱんじー"><span>パンジー</span></div><div class="product-item" data-kana="びおら"><span>ビオラ</span></div><div class="product-item" data-kana="ぷりむら"><span>プリムラ</span></div></section><section id="kana-ma" class="kana-group"><div class="product-item" data-kana="まーがれっと"><span>マーガレット</span></div></section><section id="kana-ya" class="kana-group"><div class="product-item" data-kana="ゆりおぷすでーじー"><span>ユリオプスデージー</span></div></section><section id="kana-ra" class="kana-group"><div class="product-item" data-kana="らべんだー"><span>ラベンダー</span></div></section><section id="kana-wa" class="kana-group"><div class="product-item" data-kana="わすれなぐさ"><span>ワスレナグサ</span></div></section></div><nav class="jumps" aria-label="五十音行ジャンプ"><a href="#kana-a" aria-label="あ行へ">ア</a><a href="#kana-ka" aria-label="か行へ">カ</a><a href="#kana-sa" aria-label="さ行へ">サ</a><a href="#kana-ta" aria-label="た行へ">タ</a><a href="#kana-na" aria-label="な行へ">ナ</a><a href="#kana-ha" aria-label="は行へ">ハ</a><a href="#kana-ma" aria-label="ま行へ">マ</a><a href="#kana-ya" aria-label="や行へ">ヤ</a><a href="#kana-ra" aria-label="ら行へ">ラ</a><a href="#kana-wa" aria-label="わ行へ">ワ</a></nav></div></div><footer class="panel-footer"><button class="direct" id="edit-name2" type="button" disabled>名称2変更</button><button class="direct" id="edit-product" type="button">品名を直接入力</button><button class="direct" type="button">差額</button></footer></section>
-<section class="bottom-sheet name2-panel" role="dialog" aria-modal="true" aria-labelledby="name2-heading"><div class="handle"></div><header class="panel-header"><h3 id="name2-heading">名称2を選択</h3><div class="context" id="name2-row"></div><div class="name2-selected" id="name2-product"></div><button type="button" class="close" id="name2-cancel" aria-label="変更を取り消して閉じます">×</button></header><div class="panel-content"><button type="button" id="name2-blank">空欄</button><div id="name2-list-area"><h4>名称2一覧</h4><div id="name2-history" role="region" aria-label="名称2の候補一覧" tabindex="0"></div></div><form id="name2-form"><label for="name2-input">新しい名称2を入力</label><div class="name2-entry"><input id="name2-input" type="text" autocomplete="off" enterkeyhint="done" placeholder="名称2を入力..."><button type="submit" id="name2-register" disabled>登録</button></div></form></div></section><section class="bottom-sheet quantity-panel" aria-label="数量選択の表示見本"><div class="handle"></div><header class="panel-header"><h3>数量を選択</h3><div class="context"><strong>明細行No.1 ｜ ビオラ</strong><br>現在の数量：3 ／ 単価：150円 ／ 計：450円</div><label class="close" for="main" aria-label="取消して閉じます">×</label></header><div class="panel-content"><div class="section-label">数量</div><div class="choices"><div class="choice">1</div><div class="choice">2</div><div class="choice">3</div><div class="choice">4</div><div class="choice">5</div><div class="choice">6</div><div class="choice">7</div><div class="choice">8</div><div class="choice">9</div><div class="choice">10</div><div class="choice">11</div><div class="choice">12</div></div><button class="direct" type="button">数量を直接入力</button><p class="panel-note">すべて同じ色・同じサイズの表示見本です。</p></div></section>
+<section class="bottom-sheet product-panel" aria-label="品名選択の表示見本"><div class="handle"></div><header class="panel-header"><h3>品名を選択</h3><div class="context"><strong>明細行No.1 ｜ ビオラ</strong><br>現在の品名：ビオラ ／ 名称2：フリル紫</div><label class="close" for="main" aria-label="取消して閉じます">×</label></header><div class="panel-content"><label class="event-control">イベント使用 <input type="checkbox" id="event-use"></label><div class="recent-switch"><span class="recent-toggle" aria-label="最近使用：花">花</span><div class="recent recent-flowers"><div class="choice word" title="ビオラ">ビオラ</div><div class="choice word" title="パンジー">パンジー</div><div class="choice word" title="アリッサム">アリッサム</div><div class="choice word" title="ガーデンシクラメン">ガーデンシクラメン</div><div class="choice word" title="キク">キク</div><div class="choice word" title="カルーナ">カルーナ</div><div class="choice word" title="ハボタン">ハボタン</div><div class="choice word" title="プリムラ">プリムラ</div></div><div class="recent recent-materials"><div class="choice word" title="培養土">培養土</div><div class="choice word" title="鉢">鉢</div><div class="choice word" title="肥料">肥料</div><div class="choice word" title="支柱">支柱</div><div class="choice word" title="鉢底石">鉢底石</div><div class="choice word" title="プランター">プランター</div></div><div class="recent recent-events"><span class="recent-empty">最近使用したイベントはありません</span></div></div><div class="categories"><div class="seasons"><span class="category">春</span><span class="category">夏</span><span class="category active">秋</span><span class="category">冬</span></div><span class="category">資材</span><span class="category">イベント</span></div><div class="catalog"><div class="product-list" aria-label="縦1列の品名一覧"><section id="kana-a" class="kana-group"><div class="product-item" data-kana="ありっさむ"><span>アリッサム</span></div><div class="product-item" data-kana="うぃんたーこすもす"><span>ウィンターコスモス</span></div></section><section id="kana-ka" class="kana-group"><div class="product-item" data-kana="がーでんしくらめん"><span>ガーデンシクラメン</span></div><div class="product-item" data-kana="かるーな"><span>カルーナ</span></div><div class="product-item" data-kana="きく"><span>キク</span></div></section><section id="kana-sa" class="kana-group"><div class="product-item" data-kana="しくらめん"><span>シクラメン</span></div><div class="product-item" data-kana="すいーとありっさむ"><span>スイートアリッサム</span></div></section><section id="kana-ta" class="kana-group"><div class="product-item" data-kana="だいあんさす"><span>ダイアンサス</span></div></section><section id="kana-na" class="kana-group"><div class="product-item" data-kana="なでしこ"><span>ナデシコ</span></div></section><section id="kana-ha" class="kana-group"><div class="product-item" data-kana="はぼたん"><span>ハボタン</span></div><div class="product-item" data-kana="ぱんじー"><span>パンジー</span></div><div class="product-item" data-kana="びおら"><span>ビオラ</span></div><div class="product-item" data-kana="ぷりむら"><span>プリムラ</span></div></section><section id="kana-ma" class="kana-group"><div class="product-item" data-kana="まーがれっと"><span>マーガレット</span></div></section><section id="kana-ya" class="kana-group"><div class="product-item" data-kana="ゆりおぷすでーじー"><span>ユリオプスデージー</span></div></section><section id="kana-ra" class="kana-group"><div class="product-item" data-kana="らべんだー"><span>ラベンダー</span></div></section><section id="kana-wa" class="kana-group"><div class="product-item" data-kana="わすれなぐさ"><span>ワスレナグサ</span></div></section></div><nav class="jumps" aria-label="五十音行ジャンプ"><a href="#kana-a" aria-label="あ行へ">ア</a><a href="#kana-ka" aria-label="か行へ">カ</a><a href="#kana-sa" aria-label="さ行へ">サ</a><a href="#kana-ta" aria-label="た行へ">タ</a><a href="#kana-na" aria-label="な行へ">ナ</a><a href="#kana-ha" aria-label="は行へ">ハ</a><a href="#kana-ma" aria-label="ま行へ">マ</a><a href="#kana-ya" aria-label="や行へ">ヤ</a><a href="#kana-ra" aria-label="ら行へ">ラ</a><a href="#kana-wa" aria-label="わ行へ">ワ</a></nav></div></div><footer class="panel-footer"><button hidden class="direct" id="edit-name2" type="button" disabled>名称2変更</button><button class="direct" id="edit-product" type="button">品名を直接入力</button><button class="direct" type="button">差額</button></footer></section>
+<section class="bottom-sheet name2-panel" role="dialog" aria-modal="true" aria-labelledby="name2-heading"><div class="handle"></div><header class="panel-header"><h3 id="name2-heading">名称2を選択</h3><div class="context" id="name2-row"></div><div class="name2-selected" id="name2-product"></div><button type="button" class="close" id="name2-cancel" aria-label="変更を取り消して閉じます">×</button></header><div class="panel-content"><button type="button" id="name2-blank">空欄</button><div id="name2-list-area"><h4>名称2一覧</h4><div id="name2-history" role="region" aria-label="名称2の候補一覧" tabindex="0"></div></div><form id="name2-form"><label for="name2-input">新しい名称2を入力</label><div class="name2-entry"><input id="name2-input" type="text" autocomplete="off" enterkeyhint="done" placeholder="名称2を入力..."><label for="direct-name2">名称2（任意）</label><input id="direct-name2" type="text" autocomplete="off" placeholder="例：ビオーレ"><button type="submit" id="name2-register" disabled>登録</button></div></form></div></section><section class="bottom-sheet quantity-panel" aria-label="数量選択の表示見本"><div class="handle"></div><header class="panel-header"><h3>数量を選択</h3><div class="context"><strong>明細行No.1 ｜ ビオラ</strong><br>現在の数量：3 ／ 単価：150円 ／ 計：450円</div><label class="close" for="main" aria-label="取消して閉じます">×</label></header><div class="panel-content"><div class="section-label">数量</div><div class="choices"><div class="choice">1</div><div class="choice">2</div><div class="choice">3</div><div class="choice">4</div><div class="choice">5</div><div class="choice">6</div><div class="choice">7</div><div class="choice">8</div><div class="choice">9</div><div class="choice">10</div><div class="choice">11</div><div class="choice">12</div></div><button class="direct" type="button">数量を直接入力</button><p class="panel-note">すべて同じ色・同じサイズの表示見本です。</p></div></section>
 <section class="bottom-sheet price-panel" aria-label="単価選択の表示見本"><div class="handle"></div><header class="panel-header"><h3>単価を選択</h3><div class="context"><strong>明細行No.1 ｜ ビオラ</strong><br>現在の単価：150円 ／ 数量：3 ／ 計：450円</div><label class="close" for="main" aria-label="取消して閉じます">×</label></header><div class="panel-content"><div class="section-label">単価（円）</div><div class="choices"><div class="choice">150</div><div class="choice">200</div><div class="choice">250</div><div class="choice">300</div><div class="choice">350</div><div class="choice">400</div><div class="choice">100</div><div class="choice">450</div><div class="choice">500</div><div class="choice">550</div><div class="choice">600</div><div class="choice">650</div><div class="choice">700</div><div class="choice">750</div><div class="choice">800</div><div class="choice">850</div><div class="choice">900</div><div class="choice">950</div></div><button class="direct" type="button">単価を直接入力</button><p class="panel-note">頻度・直前使用による色や大きさの強調はありません。</p></div></section>
 </div><p class="caption">第6版の静的表示見本です。列幅・文字サイズ・タップ領域は実機で確認します。<br>別会計は同じ日付・No.の例で、数量・金額とも個別に表示します。</p></section></main><div class="demo-toast" role="status" aria-live="polite"></div><dialog id="customer-total" aria-labelledby="customer-total-heading" aria-describedby="customer-total-amount"><button type="button" id="customer-total-close" autofocus>× 閉じる</button><div class="customer-total-content"><h2 id="customer-total-heading">お会計</h2><div id="customer-total-amount"><span id="customer-total-number"></span><small>円</small></div></div></dialog>
 <dialog id="memo-panel" aria-labelledby="memo-heading"><div class="handle" aria-hidden="true"></div><header class="memo-header"><h2 id="memo-heading">メモ</h2><button type="button" id="memo-cancel" aria-label="メモの編集を取り消して閉じる" autofocus>×</button></header><form id="memo-form"><input id="memo-input" type="text" aria-label="メモ" maxlength="200" autocomplete="off" enterkeyhint="done"><button type="submit" id="memo-register">登録</button></form></dialog>
@@ -651,7 +661,7 @@ function syncRecent(category){
 syncRecent($('.category.active'));
 // ハッシュ遷移で外側ページが動くのを防ぎ、商品一覧だけを移動します。
 all('.jumps a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const list=$('.product-list'),target=$(a.getAttribute('href'));if(!target)return;list.scrollTop+=target.getBoundingClientRect().top-list.getBoundingClientRect().top-1;}));
-all('.category').forEach(el=>{el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-pressed',String(el.classList.contains('active')));const activate=()=>{all('.category').forEach(c=>{c.classList.toggle('active',c===el);c.setAttribute('aria-pressed',String(c===el));});syncRecent(el);};el.addEventListener('click',activate);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate();}});});
+all('.category').forEach(el=>{el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-pressed',String(el.classList.contains('active')));const activate=()=>{all('.category').forEach(c=>{c.classList.toggle('active',c===el);c.setAttribute('aria-pressed',String(c===el));});syncRecent(el);renderCatalog();};el.addEventListener('click',activate);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate();}});});
 $('#focus-view').addEventListener('click',()=>{document.body.classList.add('focus-view');window.scrollTo(0,0);requestAnimationFrame(fitNumbers);});
 $('#show-guide').addEventListener('click',()=>document.body.classList.remove('focus-view'));
 document.addEventListener('change',e=>{if(e.target.name==='account-preview')sampleState();});window.addEventListener('resize',fitNumbers);
@@ -686,7 +696,7 @@ function feedbackTarget(el,message){
 }
 
 all('.quantity-panel .direct,.price-panel .direct,.add-line,.list-button,.add-account,.date').forEach(el=>feedbackTarget(el,'配置・タップ確認用です。この機能は未実装です。'));
-all('.category').forEach(el=>el.addEventListener('click',()=>tell('最近使用を分類に合わせて表示しました。商品一覧は共通の見本です。')));
+
 
 window.addEventListener('resize',metrics);if(window.visualViewport)visualViewport.addEventListener('resize',()=>requestAnimationFrame(fitNumbers));
 metrics();
@@ -709,22 +719,27 @@ function prepareRows(){
   [2,3].forEach(i=>{
    const cell=row.cells[i],value=cell.textContent.trim();
    cell.classList.add('pair-cell');cell.tabIndex=i===2?0:-1;
-   cell.setAttribute('role','button');cell.setAttribute('aria-label','単価と数量を連続入力：'+row.cells[0].textContent.trim());
+   cell.setAttribute('role','button');cell.setAttribute('aria-label',(i===2?'単価を変更：':'数量を入力：')+row.cells[0].textContent.trim());
    cell.innerHTML='';const label=document.createElement('span');label.className='pair-value';label.textContent=value;cell.append(label);
   });
  });wrapNumbers();requestAnimationFrame(fitNumbers);
 }
 function cancelPair(){pendingPair=null;$('#main').checked=true;requestAnimationFrame(fitNumbers);}
 function panelContext(panel,step){
- const {row,qty,price}=pendingPair;
- const context=panel.querySelector('.context');context.replaceChildren();
- const strong=document.createElement('strong');strong.textContent='明細行 '+row.cells[0].textContent.trim();context.append(strong,document.createElement('br'));
- context.append(step==='price'?'現在：単価 '+price.toLocaleString('ja-JP')+'円 ／ 数量 '+qty:'選択中の単価：'+pendingPair.nextPrice.toLocaleString('ja-JP')+'円 ／ 元の数量：'+qty);
- context.append(document.createElement('br'),step==='price'?'1/2 単価を選ぶと数量へ進みます。':'2/2 数量を選ぶと両方を確定します。');
+ const row=pendingPair.row,d=rowData(row),ctx=panel.querySelector('.context');
+ ctx.textContent=d.name+(d.name2?'（'+d.name2+'）':'')+' ／ 単価：'+(row.cells[2].textContent||'未入力')+'円 ／ 数量：'+(row.cells[3].textContent||'未入力');
 }
-function startPair(row){
- pendingPair={row,body:row.parentElement,qty:numeric(row.cells[3]),price:numeric(row.cells[2]),nextPrice:null};
- panelContext($('.price-panel'),'price');$('#price').checked=true;
+function startPair(row,step='quantity'){
+ if(!rowData(row).name)return;
+ pendingPair={row,body:row.parentElement};panelContext($('.'+step+'-panel'),step);$('#'+step).checked=true;
+}
+function commitNumber(value,step){
+ if(!pendingPair)return;
+ const {row,body}=pendingPair;
+ row.cells[step==='price'?2:3].textContent=value.toLocaleString('ja-JP');
+ row.cells[4].textContent=row.cells[2].textContent.trim()&&row.cells[3].textContent.trim()?(numeric(row.cells[2])*numeric(row.cells[3])).toLocaleString('ja-JP'):'';
+ prepareRows();updateTotals(body);
+ if(step==='price'){panelContext($('.quantity-panel'),'quantity');$('#quantity').checked=true;}else cancelPair();
 }
 function updateTotals(body){
  let qty=0,money=0;
@@ -738,23 +753,17 @@ function updateTotals(body){
 }
 document.addEventListener('click',e=>{
  const cell=e.target.closest('td.pair-cell');
- if(cell){e.preventDefault();if(!dragged)startPair(cell.parentElement);return;}
+ if(cell){e.preventDefault();if(!dragged)startPair(cell.parentElement,cell.cellIndex===2?'price':'quantity');return;}
  const choice=e.target.closest('.quantity-panel .choice,.price-panel .choice');
  if(choice){
   e.preventDefault();if(dragged&&e.detail!==0)return;if(!pendingPair)return;
-  if(choice.closest('.price-panel')){
-   pendingPair.nextPrice=Number(choice.textContent);panelContext($('.quantity-panel'),'quantity');$('#quantity').checked=true;
-  }else if(pendingPair.nextPrice!==null){
-   const {row,body,nextPrice}=pendingPair,qty=Number(choice.textContent);
-   [nextPrice,qty,qty*nextPrice].forEach((v,i)=>{const cell=row.cells[i+2];cell.textContent=v.toLocaleString('ja-JP');});
-   cancelPair();prepareRows();updateTotals(body);
-  }return;
+  commitNumber(Number(choice.textContent),choice.closest('.price-panel')?'price':'quantity');return;
  }
  const control=e.target.closest('label,button');
  if(!control)return;
  if(control.matches('.close,.scrim')||control.htmlFor==='main'){e.preventDefault();cancelPair();return;}
  if(control.htmlFor==='quantity'||control.htmlFor==='price'){
-  e.preventDefault();const row=visibleBody()?.querySelector('tr:not(.excluded)');if(row)startPair(row);return;
+  e.preventDefault();const row=visibleBody()?.querySelector('tr:not(.excluded)');if(row)startPair(row,control.htmlFor);return;
  }
  if(control.htmlFor==='paypay'){pendingPair=null;document.body.classList.add('demo-paypay');}
  if(control.htmlFor==='product'){pendingPair=null;}
@@ -771,14 +780,14 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'){cancelPair();return;}
- if((e.key==='Enter'||e.key===' ')&&e.target.matches('td.pair-cell')){e.preventDefault();startPair(e.target.parentElement);}
+ if((e.key==='Enter'||e.key===' ')&&e.target.matches('td.pair-cell')){e.preventDefault();startPair(e.target.parentElement,e.target.cellIndex===2?'price':'quantity');}
 });
 all('.quantity-panel .choice,.price-panel .choice').forEach(el=>{
  el.tabIndex=0;el.setAttribute('role','button');el.classList.add('tap-target');
  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();dragged=false;el.click();}});
 });
-$('.quantity-panel .panel-note').textContent='数量の選択で単価・数量を同時確定します。×・外側で両方取消です。';
-$('.price-panel .panel-note').textContent='数量を選ぶまでは元の2値を保持します。×・外側で両方取消です。';
+$('.quantity-panel .panel-note').textContent='数量を選ぶと入力画面へ戻ります。×で閉じても商品・単価は残ります。';
+$('.price-panel .panel-note').textContent='単価を選ぶと当該明細だけに反映し、数量パネルへ戻ります。';
 prepareRows();
 
 
@@ -800,7 +809,7 @@ function formatDisplayName(name,name2){
 function originalNames(row){
  if(!nameTestOriginal.has(row)){
   const cell=row.cells[0],wrapper=cell.querySelector('.cell-text');
-  const copy=wrapper.cloneNode(true);copy.querySelectorAll('.row-no').forEach(el=>el.remove());
+  const copy=wrapper.cloneNode(true);copy.querySelectorAll('.row-no,.item-badge').forEach(el=>el.remove());
   nameTestOriginal.set(row,{name:copy.textContent.trim(),name2:row.cells[1].textContent.trim()});
  }
  return nameTestOriginal.get(row);
@@ -815,7 +824,7 @@ function renderNameTest(){
    const target=wrapper.querySelector('label')||wrapper;
    const number=target.querySelector('.row-no');
    target.replaceChildren();if(number)target.append(number);
-   const text=document.createElement('span');text.className='name-test-string';text.textContent=formatDisplayName(data.name,data.name2);target.append(text);
+   const text=document.createElement('span');text.className='name-test-string';text.textContent=formatDisplayName(data.name,data.name2);target.append(text);decorateRow(row,target);
    cell.title=data.name+(data.name2?'('+data.name2+')':'');row.cells[1].textContent=data.name2;
   });
  });
@@ -856,7 +865,7 @@ renderNameTest();
 
 // 比較試作：履歴はこのページを開いている間だけ保持します。永続保存は未実装です。
 const name2History=new Map();
-let editingRow=null,editorMode=null,editorKind='flower';
+let eventDefault=false; let editingRow=null,editorMode=null,editorKind='flower';
 const phone=$('.phone'),editor=$('.name2-panel'),entry=$('#name2-input');
 const materialNames=new Set(['培養土','鉢','肥料','支柱','鉢底石','プランター']);
 function rowData(row){
@@ -877,7 +886,7 @@ function syncProductContext(){
  const row=currentRow();if(!row)return;editingRow=row;
  const d=rowData(row),ctx=$('.product-panel .context');
  ctx.textContent='明細行No.'+(row.rowIndex)+' ｜ 現在の品名：'+(d.name||'未入力')+' ／ 名称2：'+(d.name2||'空欄');
- $('#edit-name2').disabled=!(d.name&&d.kind==='flower');
+ $('#edit-name2').disabled=true;$('#event-use').checked=d.name?!!d.eventUse:eventDefault;
 }
 function renderEditedRow(row){
  const d=rowData(row);row.dataset.fullName=d.name;row.dataset.fullName2=d.name2;
@@ -885,7 +894,7 @@ function renderEditedRow(row){
  if(!wrapper){cell.textContent='';wrapper=document.createElement('span');wrapper.className='cell-text';cell.append(wrapper);}
  const target=wrapper.querySelector('label')||wrapper,number=target.querySelector('.row-no');
  target.replaceChildren();if(number)target.append(number);
- const text=document.createElement('span');text.className='name-test-string';text.textContent=formatDisplayName(d.name,d.name2);target.append(text);
+ const text=document.createElement('span');text.className='name-test-string';text.textContent=formatDisplayName(d.name,d.name2);target.append(text);decorateRow(row,target);
  cell.title=d.name+(d.name2?'('+d.name2+')':'');row.cells[1].textContent=d.name2;
  requestAnimationFrame(measureNameTest);
 }
@@ -900,42 +909,37 @@ function editorViewport(){
  phone.classList.toggle('name2-keyboard',!!compact);
  if(compact){const box=phone.getBoundingClientRect();phone.style.setProperty('--editor-left',box.left+'px');phone.style.setProperty('--editor-width',box.width+'px');phone.style.setProperty('--editor-top',vv.offsetTop+'px');phone.style.setProperty('--editor-height',vv.height+'px');}
 }
-function openNameEditor(mode='name2'){
- const row=currentRow();if(!row)return;editingRow=row;const d=rowData(row);
- if(mode==='name2'&&(!d.name||d.kind!=='flower'))return;
- editorMode=mode;pendingPair=null;$('#main').checked=true;phone.classList.add('name2-open');
- $('#name2-heading').textContent=mode==='name2'?'名称2を選択':'品名を直接入力';
- $('#name2-row').textContent='明細行No.'+row.rowIndex+' ｜ 選択中の品名';
- $('#name2-product').textContent=d.name||'未入力';
- $('#name2-form label').textContent=mode==='name2'?'新しい名称2を入力':'品名を入力';
- entry.placeholder=mode==='name2'?'名称2を入力...':'品名を入力...';entry.value=mode==='name2'?'':d.name;
- $('#name2-blank').hidden=mode!=='name2';$('#name2-list-area').hidden=mode!=='name2';
- $('#name2-register').disabled=!entry.value.trim();
- const list=$('#name2-history');list.replaceChildren();
- const values=name2History.get(d.name)||[];
- if(!values.length){const p=document.createElement('p');p.className='name2-empty';p.textContent='この品名の名称2はまだありません';list.append(p);}
- values.forEach(value=>{const b=document.createElement('button');b.type='button';b.textContent=value;b.addEventListener('click',e=>{if(dragged&&e.detail!==0)return;commitName2(value);});list.append(b);});
- list.scrollTop=0;list.classList.toggle('has-scroll',values.length>4);
- editor.querySelector('.panel-content').scrollTop=0;$('#name2-cancel').focus({preventScroll:true});editorViewport();
+function openNameEditor(){
+ const row=currentRow();if(!row)return;editingRow=row;editorKind=selectedKind();
+ const d=rowData(row);editorMode='product';pendingPair=null;$('#main').checked=true;phone.classList.add('name2-open');
+ $('#name2-heading').textContent='直接入力';$('#name2-row').textContent='商品マスター未掲載品';$('#name2-product').textContent='品名と任意の名称2を入力します';
+ $('#name2-form label').textContent='品名';entry.placeholder='例：ビオラ';entry.value=d.name;
+ $('#direct-name2').value=d.name2;$('#name2-blank').hidden=true;$('#name2-list-area').hidden=true;
+ $('#name2-register').disabled=!entry.value.trim();$('#name2-cancel').focus({preventScroll:true});
 }
-function selectProduct(name,kind){
- const row=currentRow();if(!row)return;editingRow=row;nameTestOn=false;
- const previous=rowData(row),different=previous.name!==name||previous.kind!==kind;
- const data={name,name2:different?'':previous.name2,kind};
- if(kind!=='flower')data.name2='';
- if(row.classList.contains('blank')){row.classList.remove('blank');row.cells[2].textContent='0';row.cells[3].textContent='0';row.cells[4].textContent='0';}
- nameTestOriginal.set(row,data);prepareRows();renderNameTest();syncProductContext();
- if(kind==='flower')openNameEditor();else{$('#main').checked=true;}
+function selectProduct(product,kind){
+ const row=currentRow();if(!row)return;
+ const previous=rowData(row),isNew=!previous.name;
+ const data={...product,kind:product.kind||kind,eventUse:isNew?eventDefault:!!previous.eventUse};
+ nameTestOriginal.set(row,data);row.classList.remove('blank');
+ row.cells[2].textContent=product.price===null?'':product.price.toLocaleString('ja-JP');
+ if(isNew)row.cells[3].textContent='';
+ row.cells[4].textContent=row.cells[3].textContent.trim()&&row.cells[2].textContent.trim()?(numeric(row.cells[2])*numeric(row.cells[3])).toLocaleString('ja-JP'):'';
+ nameTestOn=false;prepareRows();renderNameTest();renderEditedRow(row);prepareProductTargets();updateTotals(row.parentElement);
+ if(product.id){const list=recentProducts.get(data.kind)||[];recentProducts.set(data.kind,[product,...list.filter(p=>p.id!==product.id)].slice(0,12));renderRecentProducts();}
+ if(product.price===null)startPair(row,'price');else if(isNew)startPair(row);else $('#main').checked=true;
 }
+
 function commitName2(value){
  if(!editorMode||editorMode!=='name2')return;
  const d=rowData(editingRow);d.name2=value;rememberName2(d.name,value);nameTestOn=false;renderNameTest();closeNameEditor();
 }
 $('#name2-form').addEventListener('submit',e=>{
  e.preventDefault();if(!entry.value.trim()||e.isComposing)return;
- const value=entry.value.trim();
- if(editorMode==='product'){const kind=editorKind;closeNameEditor();selectProduct(value,kind);}else commitName2(value);
+ const product={name:entry.value.trim(),name2:$('#direct-name2').value.trim(),kind:editorKind,id:null,classCode:888,abbr:'',price:null};
+ closeNameEditor();selectProduct(product,editorKind);
 });
+
 entry.addEventListener('input',()=>$('#name2-register').disabled=!entry.value.trim());
 entry.addEventListener('focus',()=>requestAnimationFrame(editorViewport));entry.addEventListener('blur',()=>phone.classList.remove('name2-keyboard'));
 window.visualViewport?.addEventListener('resize',editorViewport);window.visualViewport?.addEventListener('scroll',editorViewport);
@@ -953,7 +957,7 @@ document.addEventListener('click',e=>{
   editingRow=cell.parentElement;pendingPair=null;syncProductContext();$('#product').checked=true;return;
  }
  const choice=e.target.closest('.product-item,.product-panel .choice');
- if(choice){e.preventDefault();e.stopImmediatePropagation();if(dragged&&e.detail!==0)return;selectProduct(displayFullText(choice.querySelector('span')||choice).trim(),choice.dataset.kind||(choice.closest('.recent-materials')?'material':selectedKind()));return;}
+ if(choice){e.preventDefault();e.stopImmediatePropagation();if(dragged&&e.detail!==0)return;const product=demoMaster.find(p=>p.id===choice.dataset.productId);if(product)selectProduct(product,product.kind);return;}
  if(e.target.closest('label[for="product"]')){editingRow=visibleBody()?.querySelector('tr:not(.excluded)');syncProductContext();}
 },true);
 document.addEventListener('keydown',e=>{
@@ -962,12 +966,8 @@ document.addEventListener('keydown',e=>{
 },true);
 const flowerCatalog=$('.product-list').innerHTML;
 function prepareProductTargets(){all('.product-item,.product-panel .choice').forEach(el=>{el.tabIndex=0;el.setAttribute('role','button');});all('.sheet-scroll tbody tr:not(.excluded) td:first-child').forEach(el=>{el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label','品名を選択');});}
-all('.category').forEach(el=>el.addEventListener('click',()=>{
- const kind=selectedKind(),list=$('.product-list');
- if(kind==='flower')list.innerHTML=flowerCatalog;
- else{list.replaceChildren();const names=kind==='material'?[...materialNames]:['寄せ植え体験（試作）'];names.forEach(name=>{const item=document.createElement('div');item.className='product-item';item.dataset.kind=kind;const text=document.createElement('span');text.textContent=name;item.append(text);list.append(item);});}
- list.scrollTop=0;$('.jumps').style.visibility=kind==='flower'?'visible':'hidden';prepareProductTargets();
-}));
+all('.category').forEach(el=>el.addEventListener('click',renderCatalog));
+
 document.addEventListener('change',e=>{if(e.target.name==='account-preview'){closeNameEditor();editingRow=null;prepareProductTargets();syncProductContext();}});
 prepareProductTargets();syncProductContext();
 const prototypeNote=document.createElement('p');prototypeNote.className='small';prototypeNote.textContent='名称2パネル比較試作：品名を選ぶと開きます。履歴は品名ごと・このページを開いている間だけ保持します。再読み込みで消えます。資材は見本候補、イベントは試作用候補です。永続保存・Access連携は未実装です。';$('.guide').append(prototypeNote);
@@ -1110,7 +1110,7 @@ renderHold();
 // 省略は表示専用です。ブラウザーのellipsisには文字種を任せずASCIIの3点を実測して挿入します。
 // 編集用Map・明細の全文・候補選択値は変更しません。最近使用は全文の横スクロール、名称2履歴は全文の折返しを維持します。
 const displaySources=new WeakMap();
-const asciiTargets='#memo-display,#hold-name-value,#hold-display-time,#hold-message,.name-test-string,.product-item>span,.old-recent>span,.choice.word:not(.recent .word)';
+const asciiTargets='#memo-display,#hold-name-value,#hold-display-time,#hold-message,.name-test-string,.product-item>span:not(.item-badge),.old-recent>span,.choice.word:not(.recent .word)';
 function displayFullText(el){
  if(el.dataset.displayFull!==undefined)return el.dataset.displayFull;
  const saved=displaySources.get(el);
@@ -1275,6 +1275,7 @@ function renderAccountHeader(){
  renderHold();renderMemo();wrapNumbers();requestAnimationFrame(()=>{fitNumbers();scheduleAsciiDisplay();});
 }
 function showAccount(a){
+ if(activeAccount&&activeAccount!==a)eventDefault=false;
  if(activeAccount)activeAccount.scrollTop=$('.sheet-scroll').scrollTop;
  pendingPair=null;editingRow=null;$('#main').checked=true;nameTestOn=false;
  const current=$('.cash-body');if(current!==a.body)current.replaceWith(a.body);
@@ -1807,7 +1808,95 @@ document.addEventListener('keydown',e=>{if(datePanel.open&&e.key==='Escape'){e.s
 document.addEventListener('click',e=>{const trigger=e.target.closest('.date');if(trigger){e.preventDefault();e.stopImmediatePropagation();if(!dragged||e.detail===0)openDatePanel(trigger);}},true);
 window.addEventListener('resize',placeDatePanel);window.visualViewport?.addEventListener('resize',placeDatePanel);window.visualViewport?.addEventListener('scroll',placeDatePanel);
 
+// UI-only sample master. This is deliberately not a definition of the production CSV.
+const eventLabel=$('#event-use');
+const demoMaster=[];
+const seasonalNames={春:['アリッサム','ダイアンサス','ナデシコ','プリムラ','マーガレット','ワスレナグサ'],夏:['キク','ナデシコ','ラベンダー'],秋:['アリッサム','ウィンターコスモス','ガーデンシクラメン','カルーナ','キク','シクラメン','スイートアリッサム','ハボタン','パンジー','ビオラ','プリムラ','ユリオプスデージー','ラベンダー'],冬:['ガーデンシクラメン','シクラメン','ハボタン','パンジー','ビオラ','プリムラ']};
+const sourceCatalog=document.createElement('div');sourceCatalog.innerHTML=flowerCatalog;
+[...sourceCatalog.querySelectorAll('.product-item')].forEach((el,i)=>{
+ const name=el.textContent.trim();demoMaster.push({id:'sample-flower-'+i,name,name2:name==='ビオラ'?'大量処理':'',kana:el.dataset.kana,kind:'flower',abbr:name==='シクラメン'?'鉢':name==='ラベンダー'?'ハ':'苗',price:name==='ビオラ'?150:200+(i%4)*50,seasons:Object.keys(seasonalNames).filter(k=>seasonalNames[k].includes(name))});
+});
+demoMaster.push({id:'sample-viola-2',name:'ビオラ',name2:'ビオーレ',kana:'びおら',kind:'flower',abbr:'苗',price:200,seasons:['秋','冬']},
+ {id:'sample-viola-3',name:'ビオラ',name2:'フリンジビオラ',kana:'びおら',kind:'flower',abbr:'苗',price:250,seasons:['秋','冬']});
+[['培養土','ばいようど'],['鉢','はち'],['肥料','ひりょう'],['支柱','しちゅう'],['鉢底石','はちぞこいし'],['プランター','ぷらんたー']].forEach(([name,kana],i)=>demoMaster.push({id:'sample-material-'+i,name,name2:name==='培養土'?'5L':'',kana,kind:'material',abbr:'',price:300+i*100}));
+demoMaster.push({id:'sample-event',name:'寄せ植え体験',name2:'デモ',kana:'よせうえたいけん',kind:'event',abbr:'',price:1500});
+const recentProducts=new Map();
+function badge(text,type){const b=document.createElement('span');b.className='item-badge '+type;b.textContent=text;return b;}
+function decorateRow(row,target){
+ const d=nameTestOriginal.get(row)||{};if(d.abbr)target.prepend(badge(d.abbr,'class-badge'));if(d.eventUse)target.prepend(badge('イ','event-badge'));
+}
+function productButton(p,cls){
+ const el=document.createElement('button');el.type='button';el.className=cls;el.dataset.productId=p.id;
+ if(p.abbr)el.append(badge(p.abbr,'class-badge'));
+ const text=document.createElement('span');text.textContent=p.name+(p.name2?'（'+p.name2+'）':'');el.append(text);el.title=text.textContent;return el;
+}
+function renderRecentProducts(){
+ for(const [kind,selector] of [['flower','.recent-flowers'],['material','.recent-materials'],['event','.recent-events']]){
+  const area=$(selector);area.replaceChildren();const items=recentProducts.get(kind)||[];
+  if(!items.length){const t=document.createElement('span');t.className='recent-empty';t.textContent='最近使用した商品はありません';area.append(t);}
+  items.forEach(p=>area.append(productButton(p,'choice word')));
+ }
+}
+const kanaKeys=['a','ka','sa','ta','na','ha','ma','ya','ra','wa'];
+function kanaIndex(kana){const c=kana.normalize('NFD')[0];return ['あいうえお','かきくけこ','さしすせそ','たちつてと','なにぬねの','はひふへほ','まみむめも','やゆよ','らりるれろ','わをん'].findIndex(s=>s.includes(c));}
+function renderCatalog(){
+ const kind=selectedKind(),season=$('.category.active').textContent.trim();
+ const list=$('.product-list');list.replaceChildren();
+ const items=demoMaster.filter(p=>p.kind===kind&&(kind!=='flower'||p.seasons.includes(season))).sort((a,b)=>a.kana.localeCompare(b.kana,'ja')||a.name2.localeCompare(b.name2,'ja'));
+ kanaKeys.forEach((key,i)=>{const group=document.createElement('section');group.className='kana-group';group.id='kana-'+key;items.filter(p=>kanaIndex(p.kana)===i).forEach(p=>group.append(productButton(p,'product-item')));list.append(group);});
+ list.scrollTop=0;renderRecentProducts();
+}
+eventLabel.addEventListener('change',()=>{
+ eventDefault=eventLabel.checked;const row=currentRow();if(!row)return;const d=rowData(row);
+ if(d.name){d.eventUse=eventLabel.checked;renderEditedRow(row);$('#main').checked=true;scheduleAsciiDisplay();}
+});
+const baseShowAccount=showAccount;
+showAccount=function(a){baseShowAccount(a);eventLabel.checked=eventDefault;};
+const qtyChange=document.createElement('button');qtyChange.type='button';qtyChange.className='direct';qtyChange.id='change-unit-price';qtyChange.textContent='単価変更';
+$('.quantity-panel .panel-content').prepend(qtyChange);
+qtyChange.onclick=()=>{if(pendingPair)startPair(pendingPair.row,'price');};
+// Reuse the existing numeric panels with an inline field for values outside the presets.
+for(const step of ['quantity','price']){
+ const panel=$('.'+step+'-panel'),trigger=panel.querySelector('.direct:not(#change-unit-price)');
+ const form=document.createElement('form');form.className='number-form';form.hidden=true;
+ const input=document.createElement('input');input.type='number';input.inputMode=step==='price'?'decimal':'numeric';input.min='0';input.step=step==='price'?'any':'1';input.required=true;input.setAttribute('aria-label',step==='price'?'単価を直接入力':'数量を直接入力');
+ const submit=document.createElement('button');submit.type='submit';submit.textContent='決定';form.append(input,submit);trigger.after(form);
+ trigger.onclick=e=>{e.stopImmediatePropagation();form.hidden=!form.hidden;if(!form.hidden){input.value='';input.focus();}};
+ form.onsubmit=e=>{e.preventDefault();const value=Number(input.value);if(!input.value||!Number.isFinite(value)||value<0||(step==='quantity'&&!Number.isInteger(value)))return;commitNumber(value,step);form.hidden=true;};
+}
+// Remove obsolete demo-only notices from the guide, retaining the regression sample controls.
+$('.guide>p:not(.small)').textContent='仮マスターで商品選択→数量入力を試します。単価変更と直接入力も操作できます。';
+all('.guide>p.small').forEach(el=>el.remove());
+const currentNote=document.createElement('p');currentNote.className='small';currentNote.textContent='すべてテスト用です。商品・季節区分・価格は仮マスターで、本番資料ではありません。画面間の移動では入力を保持しますが、再読込で消えます。CSV・クラウド・Access連携・本番保存は未実装です。';$('.guide').append(currentNote);
+$('.guide details:has(.old-recent)')?.remove();
+const how=$('.guide details');if(how)how.remove(); // Superseded public upload instructions are not part of this demo UI.
+$('.demo-bar>span').firstChild.textContent='売上入力デモ／仮データ・保存なし';
+$('.app-header h2').textContent='売上入力';
+$('.stage-caption').textContent='花のこみち 管理システム／デモ';
+$('.footer-note').innerHTML='<span>仮データ・デモ</span><span>再読込で消えます</span>';
+const back=document.createElement('button');back.type='button';back.className='top-back';back.textContent='〈 TOPへ戻る';$('.app-header').prepend(back);back.onclick=()=>showScreen('top');
+function svgIcon(name){
+ const paths={sales:'M4 4h16v16H4z M8 8h8 M8 12h3 M8 16h8',stock:'m3 7 9-4 9 4v10l-9 4-9-4z M3 7l9 4 9-4 M12 11v10',waste:'M4 7h16 M9 7V4h6v3 M6 7l1 14h10l1-14 M10 11v6 M14 11v6',data:'M12 3v12 M7 10l5 5 5-5 M4 16v5h16v-5',gear:'M9 3h6l1 3 3 1 2 5-2 5-3 1-1 3H9l-1-3-3-1-2-5 2-5 3-1z M15 12a3 3 0 1 0-6 0 3 3 0 0 0 6 0'};
+ return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[name]+'"/></svg>';
+}
+const topScreen=document.createElement('section');topScreen.className='menu-screen';topScreen.id='top-screen';
+topScreen.innerHTML='<header class="home-heading"><h1>花のこみち<br><span>管理システム</span></h1><button type="button" class="settings" disabled aria-label="設定（未実装）">'+svgIcon('gear')+'</button></header><p class="demo-notice">操作確認用デモ・すべて仮データです</p><nav class="home-grid"><button type="button" data-screen="sales">'+svgIcon('sales')+'<strong>売上入力</strong></button><button type="button" disabled>'+svgIcon('stock')+'<strong>在庫管理</strong><small>未実装</small></button><button type="button" disabled>'+svgIcon('waste')+'<strong>廃棄等管理</strong><small>未実装</small></button><button type="button" data-screen="data">'+svgIcon('data')+'<strong>データ取込・出力</strong></button></nav><section class="history-section"><h2>処理履歴</h2><p>実際の取込・出力の実績はありません。</p><div class="history-list" tabindex="0" aria-label="処理履歴の表示サンプル・実績ではありません"><strong class="sample-label">以下は表示サンプルです（実績ではありません）</strong></div></section>';
+const historySamples=[['12/07 18:42','Access取込完了','会計データ18件・正常'],['12/07 18:35','会計データ出力','18件・Access確認待ち'],['12/07 09:10','商品マスター取込','花245件・資材38件・イベント6件'],['12/06 18:30','会計データ出力失敗','サンプル：出力できませんでした'],['12/06 09:10','商品マスター取込','サンプル：取込完了']];
+historySamples.forEach(([date,title,detail])=>{const row=document.createElement('article');const time=document.createElement('small');time.textContent=date+'（サンプル）';const label=document.createElement('strong');label.textContent=title;const text=document.createElement('p');text.textContent=detail;row.append(time,label,text);topScreen.querySelector('.history-list').append(row);});
+const dataScreen=document.createElement('section');dataScreen.className='menu-screen';dataScreen.id='data-screen';
+dataScreen.innerHTML='<button type="button" class="top-back" data-screen="top">〈 TOPへ戻る</button><h1>データ取込・出力</h1><p class="demo-notice">ボタン配置のみのデモです。取込・出力・通信は行いません。</p><div class="data-buttons"><button type="button" disabled>商品マスター取込 <small>未実装</small></button><button type="button" disabled>会計データ出力 <small>未実装</small></button><button type="button" disabled>クラウド接続テスト <small>未実装</small></button></div>';
+phone.append(topScreen,dataScreen);
+function showScreen(screen){
+ cancelPair();closeRowSwipe();phone.classList.remove('name2-open');editorMode=null;
+ document.body.dataset.screen=screen;topScreen.hidden=screen!=='top';dataScreen.hidden=screen!=='data';
+ if(screen==='sales'){requestAnimationFrame(()=>{fitNumbers();scheduleAsciiDisplay();});back.focus({preventScroll:true});}
+ else (screen==='top'?topScreen.querySelector('[data-screen="sales"]'):dataScreen.querySelector('button')).focus({preventScroll:true});
+}
+all('[data-screen]').forEach(b=>b.addEventListener('click',()=>showScreen(b.dataset.screen)));
+renderCatalog();
+
 showAccount(initialAccount);
+showScreen("top");
 
 </script></body></html>
 
